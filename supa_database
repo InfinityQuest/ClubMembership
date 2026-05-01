@@ -1,0 +1,13 @@
+export SUPABASE_URL="postgres://postgres.fjjunmcnsrxvgapvrnlo:rykb13-cacqyc-varven@aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres"
+
+export SUPABASE_URL="postgresql://postgres:rykb13-cacqyc-varven@db.fjjunmcnsrxvgapvrnlo.supabase.co:5432/postgres"
+
+export SUPABASE_URL="postgresql://postgres.fjjunmcnsrxvgapvrnlo:rykbl3-cacqyc-varven@aws-1-ap-southeast-1.pooler.supabase.com:5432/postgres"
+
+export SUPABASE_URL="postgresql://postgres.fjjunmcnsrxvgapvrnlo:rykbl3-cacqyc-varven@aws-1-ap-southeast-1.pooler.supabase.com:6543/postgres"
+
+export SUPABASE_URL="postgresql://postgres.fjjunmcnsrxvgapvrnlo:bygzem-dyvhEc-cebzo2@aws-1-ap-southeast-1.pooler.supabase.com:5432/postgres"
+
+
+
+bygzem-dyvhEc-cebzo2
